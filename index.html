@@ -82,13 +82,13 @@
           </div>
         </div>
 
-        <form action="register">
+        <form>
 
           <div class="field field_title">
             <label for="title_spend_form">Título da despesa</label>
             <div class="input_box">
               <img src="public/icons/titleExpenseIcon.svg" alt="">
-              <input type="text" name="title_spend_form" id="title_spend_form" placeholder="Ex.: Almoço, Uber, Cinema...">
+              <input required type="text" name="title_spend_form" class="input_form" id="title_spend_form" placeholder="Ex.: Almoço, Uber, Cinema...">
             </div>
           </div>
 
@@ -96,7 +96,7 @@
             <label for="value_money_form">Valor</label>
             <div class="input_box">
               <img src="public/icons/coinsIcon.svg" alt="">
-              <input type="number" name="value_money_form" id="value_money_form" placeholder="R$ 0,00" min="0" step="0.01">
+              <input required type="number" class="input_form" name="value_money_form" id="value_money_form" placeholder="R$ 0,00" min="0" step="0.01">
             </div>
           </div>
 
@@ -104,10 +104,10 @@
             <label for="category_expense_form">Categoria</label>
             <div class="input_box select_box">
               <img src="public/icons/tagCategIcon.svg" alt="">
-              <select name="category_expense_form" id="category_expense_form" required>
+              <select required name="category_expense_form" class="input_form" id="category_expense_form" required>
                 <option value="" selected disabled hidden>Selecione</option>
-                <option value="alimento">Alimento</option>
-                <option value="saude">Saúde</option>
+                <option value="Alimento">Alimento</option>
+                <option value="Saúde">Saúde</option>
               </select>
             </div>
           </div>
@@ -116,7 +116,7 @@
             <label for="date_spend_form">Data</label>
             <div class="input_box">
               <img src="public/icons/calendarIcon.svg" alt="">
-              <input type="date" name="date_spend_form" id="date_spend_form">
+              <input required type="date" name="date_spend_form" class="input_form" id="date_spend_form">
             </div>
           </div>
 
@@ -124,7 +124,7 @@
             <label for="hour_spend_form">Horário</label>
             <div class="input_box">
               <img src="public/icons/clockIcon.svg" alt="">
-              <input type="time" name="hour_spend_form" id="hour_spend_form">
+              <input required type="time" name="hour_spend_form" class="input_form" id="hour_spend_form">
             </div>
           </div>
 
@@ -152,6 +152,17 @@
         </ul>
 
         <ul id="contain_expense_registered">
+           <li class="expense expense_grid alimento">
+            <div class="expense_name">
+              <img src="public/icons/Categoria=Alimento.svg" alt="" class="expense_icon">
+              <h5 class="title_expenses_registered">Almoço</h5>
+            </div>
+            <p><span class="category_chip">Alimento</span></p>
+            <p class="date_expenses_registered">12/11/2026</p>
+            <p class="hour_expenses_registered">12:30</p>
+            <h5 class="value_expenses_registered"><span class="exchange">R$</span>35,00</h5>
+          </li>
+          <!--
           <li class="expense expense_grid alimento">
             <div class="expense_name">
               <img src="public/icons/Categoria=Alimento.svg" alt="" class="expense_icon">
@@ -162,6 +173,7 @@
             <p class="hour_expenses_registered">12:30</p>
             <h5 class="value_expenses_registered"><span class="exchange">R$</span>35,00</h5>
           </li>
+
           <li class="expense expense_grid alimento">
             <div class="expense_name">
               <img src="public/icons/Categoria=Alimento.svg" alt="" class="expense_icon">
@@ -172,6 +184,7 @@
             <p class="hour_expenses_registered">12:30</p>
             <h5 class="value_expenses_registered"><span class="exchange">R$</span>35,00</h5>
           </li>
+
           <li class="expense expense_grid alimento">
             <div class="expense_name">
               <img src="public/icons/Categoria=Alimento.svg" alt="" class="expense_icon">
@@ -181,17 +194,8 @@
             <p class="date_expenses_registered">12/11/2026</p>
             <p class="hour_expenses_registered">12:30</p>
             <h5 class="value_expenses_registered"><span class="exchange">R$</span>35,00</h5>
-          </li>
-          <li class="expense expense_grid alimento">
-            <div class="expense_name">
-              <img src="public/icons/Categoria=Alimento.svg" alt="" class="expense_icon">
-              <h5 class="title_expenses_registered">Almoço</h5>
-            </div>
-            <p><span class="category_chip">Alimento</span></p>
-            <p class="date_expenses_registered">12/11/2026</p>
-            <p class="hour_expenses_registered">12:30</p>
-            <h5 class="value_expenses_registered"><span class="exchange">R$</span>35,00</h5>
-          </li>
+          </li> -->
+
         </ul>
       </section>
     </main>
